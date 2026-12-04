@@ -22,4 +22,4 @@ Power BI, DAX, Power Query
 - `HR_Analytics_dataset.csv`: the data
 - `dashboard.png`: the screenshot
 
-**Author:** Madhvi Suryawanshi
+
