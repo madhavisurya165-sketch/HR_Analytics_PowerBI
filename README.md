@@ -3,7 +3,6 @@
 
 A Power BI dashboard that analyzes employee attrition for 1,417 employees.
 
-![HR Analytics Dashboard](dashboard.png)
 
 ## Key Numbers
 - Total employees: 1,417 | Active: 1,186 | Left: 231
